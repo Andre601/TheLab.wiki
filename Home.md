@@ -1,6 +1,8 @@
-Welcome to the TheLab wiki!
+# TheLab-Wiki
 
-This wiki will help you setting up the plugin and create the minigame.
+Created by Fr33stylerRO
+
+* ### [Plugin-page](https://www.spigotmc.org/resources/thelab-minigame.26665/) | [Discussion](https://www.spigotmc.org/threads/thelab-minigame-paid.167921/)
 
 ## Setup
 * [[Installation|Installing the plugin]]
