@@ -4,10 +4,10 @@ This wiki will help you setting up the plugin and create the minigame.
 
 ## Setup
 * [[Installing the plugin]]
-    * [[config.yml|Installing the plugin#config.yml]]
-    * database.yml
-    * experiments.yml
-    * messages.yml
+    * [[config.yml|Installing the plugin#configyml]]
+    * [[database.yml|Installing the plugin#databaseyml]]
+    * [[experiments.yml|Installing the plugin#experimentsyml]]
+    * [[messages.yml|Installing the plugin#messagesyml]]
 * Commands and permissions
 
 ## Setup minigames
