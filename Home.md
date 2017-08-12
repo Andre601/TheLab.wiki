@@ -2,7 +2,7 @@
 
 Created by Fr33stylerRO
 
-* ### [Plugin-page](https://www.spigotmc.org/resources/thelab-minigame.26665/) | [Discussion](https://www.spigotmc.org/threads/thelab-minigame-paid.167921/)
+* ### [Plugin-page](https://www.spigotmc.org/resources/thelab-minigame.26665/) | [Discussion](https://www.spigotmc.org/threads/thelab-minigame-paid.167921/) | [Other plugins](https://www.spigotmc.org/resources/authors/fr33stylerro.18507/)
 
 ## Setup
 * [[Installation|Installing the plugin]]
