@@ -3,8 +3,8 @@ Welcome to the TheLab wiki!
 This wiki will help you setting up the plugin and create the minigame.
 
 ## Setup
-* [Installing the plugin]
-    * [config.yml]
+* [[Installing the plugin]]
+    * [[config.yml|Installing the plugin#config.yml]]
     * database.yml
     * experiments.yml
     * messages.yml
