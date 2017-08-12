@@ -7,7 +7,7 @@
 * [[Commands and Permissions]]
 
 **Minigames**
-* [[Available minigames#]]
+* [[Available minigames]]
     * [[Gold Rush|Available minigames#gold rush]]
     * [[Dodge Ball|Available minigames#dodge ball]]
     * [[Electric Floor|Available minigames#electric floor]]
