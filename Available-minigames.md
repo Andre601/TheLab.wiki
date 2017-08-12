@@ -12,20 +12,20 @@ The design of the page is as follows:
 
 # Minigames
 
-* [[Gold Rush|Available minigames#Gold Rush]]
-* [[Dodge Ball|Available minigames#Dodge Ball]]
-* [[Electric Floor|Available minigames#Electric Floor]]
-* [[Build a Snowman|Available minigames#Build a Snowman]]
-* [[Crazy Paint|Available minigames#Crazy Paint]]
-* [[Baloon Pop|Available minigames#Baloon Pop]]
-* [[Splegg|Available minigames#Splegg]]
-* [[Whack a Mob|Available minigames#Whack a Mob]]
-* [[Fight|Available minigames#Fight]]
-* [[Boatwars|Available minigames#Boatwars]]
-* [[Pig Racing|Available minigames#Pig Racing]]
-* [[Rocket Race|Available minigames#Rocket Race]]
-* [[Breaking Blocks|Available minigames#Breaking Blocks]]
-* [[Catastrphic Failure|Available minigames#Catastrphic Failure]]
+* [[Gold Rush|Available minigames#gold rush]]
+* [[Dodge Ball|Available minigames#dodge ball]]
+* [[Electric Floor|Available minigames#electric floor]]
+* [[Build a Snowman|Available minigames#build a snowman]]
+* [[Crazy Paint|Available minigames#crazy paint]]
+* [[Baloon Pop|Available minigames#baloon pop]]
+* [[Splegg|Available minigames#splegg]]
+* [[Whack a Mob|Available minigames#whack a mob]]
+* [[Fight|Available minigames#fight]]
+* [[Boatwars|Available minigames#boatwars]]
+* [[Pig Racing|Available minigames#pig racing]]
+* [[Rocket Race|Available minigames#rocket race]]
+* [[Breaking Blocks|Available minigames#breaking blocks]]
+* [[Catastrphic Failure|Available minigames#catastrphic failure]]
 
 ## Gold Rush
 ```
