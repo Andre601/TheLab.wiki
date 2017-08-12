@@ -1,3 +1,5 @@
+* [[Main page|Home]]
+
 **Setup**
 * [[Installation|Installing the plugin]]
     * [[config.yml|Installing the plugin#configyml]]
