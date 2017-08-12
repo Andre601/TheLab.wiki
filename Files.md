@@ -94,7 +94,7 @@ Here, you can setup, if the plugin should use a MySQL-connection.
 
 ## database.yml  
 The Database contains all saved games and the connected minigames of them.  
->ou shouldn't change anything there, unless, you're knowing, what you do!
+you shouldn't change anything there, unless, you're knowing, what you do!
 
 ## experiments.yml  
 This file contains all available minigames, that can be used in the plugin.  
