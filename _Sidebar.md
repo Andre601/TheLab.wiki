@@ -4,6 +4,7 @@
     * [[database.yml|Installing the plugin#databaseyml]]
     * [[experiments.yml|Installing the plugin#experimentsyml]]
     * [[messages.yml|Installing the plugin#messagesyml]]
+
 **Minigames**
 * Adding a minigame
 * Available minigames
