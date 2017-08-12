@@ -11,6 +11,7 @@ This wiki will help you setting up the plugin and create the minigame.
 * Commands and permissions
 
 ## Setup minigames
+* Adding a minigame
 * Available minigames
     * Geld Rush
     * Dodge Ball
