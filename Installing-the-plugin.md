@@ -7,10 +7,10 @@ You can get the link to the Ressourcepack by contacting Fr33stylerRO.
 
 After setup everything and restarting the server, you will find the new created folder "TheLab" inside your plugins folder.  
 This folder contains the following files:
-* [[config.yml|Installing the plugin#config.yml]]
-* [[database.yml|Installing the plugin#Database.yml]]
-* [[experiments.yml|Installing the plugin#experiments.yml]]
-* [[messages.yml|Installing the plugin#messages.yml]]
+* [[config.yml|Installing the plugin#configyml]]
+* [[database.yml|Installing the plugin#databaseyml]]
+* [[experiments.yml|Installing the plugin#experimentsyml]]
+* [[messages.yml|Installing the plugin#messagesyml]]
 
 ## Config.yml
 The config.yml contains the main settings of the plugin.
