@@ -44,7 +44,7 @@ Should players ingame be able to see the chat of other players, that are not in 
 ```yaml
 AutoJoinOnEnd: <true/false>
 ```
-Default: `true` 
+Default: `true`  
 If set to true, players will automaticly join the game, if it is finished.  
 I recommend, set it to `false`, if you using BungeeMode.
 
