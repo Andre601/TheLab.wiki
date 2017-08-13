@@ -33,7 +33,8 @@ setup-wizard explains, in wich setup this command is available:
 | /tl addspawn       | tl.admin   | experiment   | Adds a spawnpoint to the experiment        |
 | /tl addsecondspawn | tl.admin   | experiment   | Adds a second spawnpoint to the experiment |
 | /tl addthirdspawn  | tl.admin   | experiment   | Adds a third spawnpoint to the experiment  |
+| /tl setselection   | tl.admin   | experiment   | Saves the selected area                    |
 | /tl setlobby       | tl.admin   | game         | Sets the lobby of the game                 |
 | /tl addlobby       | tl.admin   | game         | Adds a lobbypoint, when the game starts    |
 | /tl addpath        | tl.admin   | game         | Adds a waypoint to the path of Dr. Zuk     |
-| /tl setselection   | tl.admin   | both         | Saves the selected area                    |
+| /tl setdoor        | tl.admin   | game         | Sets the door, where Dr. Zuk enters        |
