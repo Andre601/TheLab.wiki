@@ -23,7 +23,11 @@ Whitelist:
 - /<allowed command>
 - ...
 ```
-Default: `/mute` and `/list`  
+Defaults:
+```
+- /mute
+- /list
+```  
 A list of commands, that the player should be able to use while in the game.
 
 ----
@@ -38,7 +42,7 @@ Spaws a colored glasspane, that shows, if the game is available (green) or not (
 PrivateChat: <true/false>
 ```
 Default: `true`  
-Should players ingame be able to see the chat of other players, that are not in the game and vise-versa?
+Should players ingame be able to see the chat of other players (false), that are not in the game and vise-versa?
 
 ----
 ```yaml
@@ -55,7 +59,13 @@ CommandsWin:
 - <command>
 - ...
 ```
-Default: `money give %first% 0`, `money give %second% 0`, `money give %third% 0` and `money give %other% 0`  
+Defaults:
+```
+- money give %first% 0
+- money give %second% 0
+- money give %third% 0
+- money give %other% 0
+```  
 List of commands, that should be run from console, after the game has finished.  
 You can use the placeholders `%first%`, `%second%`, `%third%` and `%other%` for the player on the first, second, third place and any other.
 
@@ -65,7 +75,11 @@ BungeeMode:
   Enabled: <true/false>
   ServerOnGameEnd: <servername>
 ```
-Default: Enabled is set to `false` and the ServerOnGameEnd is set to `Hub`  
+Defaults:
+```
+Enabled: false
+ServerOnGameEnd: Hub
+```  
 If BungeeMode is enabled, every player, that joins the server will automaticly join the game.  
 If the game ends, the player will be send to the configured Server (You need to set `AutoJoinOnEnd` to false).
 
