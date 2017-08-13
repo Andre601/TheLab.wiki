@@ -8,7 +8,7 @@ This page contains all available commands and permissions in the game.
 ## Player commands
 | command       | permission | description       |
 | -------       | ---------- | ----------------- |
-| /tl join <id> | _none_     | Join a arena.     |
+| /tl join \<id> | _none_     | Join a arena.     |
 | /tl leave     | _none_     | Leaving the game. |
 
 ## Admin commands
