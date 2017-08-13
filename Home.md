@@ -27,7 +27,7 @@ Plugin created by Fr33stylerRO
     * [[Breaking Blocks|Available minigames#breaking blocks]]
     * [[Catastrphic Failure|Available minigames#catastrphic failure]]
 
-**Files**
+## Files
 * [[Overview|Files]]
     * [[config.yml|Files#configyml]]
     * [[database.yml|Files#databaseyml]]
