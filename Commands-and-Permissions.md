@@ -12,13 +12,13 @@ This page contains all available commands and permissions in the game.
 | /tl leave     | _none_     | Leaving the game. |
 
 ## Admin commands
-| Command                             | permission | description                     |
-| ---------------------------         | ---------- | ------------------------------- |
-| /tl create <id> <MinPlayer>         | tl.admin   | Creates a new game              |
-| /tl delete                          | tl.admin   | Deletes a existing game         |
-| /tl addexperiment <id> <experiment> | tl.admin   | adds a experiment (minigame)    |
-| /tl delexperiment <id> <experiment> | tl.admin   | Removes a experiment (minigame) |
-| /tl reload                          | tl.admin   | Reloads the plugin              |
+| Command                               | permission | description                     |
+| ------------------------------------- | ---------- | ------------------------------- |
+| /tl create \<id> \<MinPlayer>         | tl.admin   | Creates a new game              |
+| /tl delete \<id>                      | tl.admin   | Deletes a existing game         |
+| /tl addexperiment \<id> \<experiment> | tl.admin   | adds a experiment (minigame)    |
+| /tl delexperiment \<id> \<experiment> | tl.admin   | Removes a experiment (minigame) |
+| /tl reload                            | tl.admin   | Reloads the plugin              |
 
 ## Special commands
 This commands are **only** available threw the setup-wizard!
