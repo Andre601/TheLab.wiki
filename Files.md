@@ -54,6 +54,13 @@ I recommend, set it to `false`, if you using BungeeMode.
 
 ----
 ```yaml
+DisableMobsInAreaMap: <true/false>
+```  
+Default: `false`  
+If set to true, the plugin will prevent any Mobspawning in the world, except Mobspawning from itself.
+
+----
+```yaml
 CommandsWin:
 - <command>
 - <command>
@@ -74,14 +81,17 @@ You can use the placeholders `%first%`, `%second%`, `%third%` and `%other%` for 
 BungeeMode:
   Enabled: <true/false>
   ServerOnGameEnd: <servername>
+  StopServerOnEnd: <true/false>
 ```
 Defaults:
 ```
 Enabled: false
 ServerOnGameEnd: Hub
+StopServerOnEnd: false
 ```  
 If BungeeMode is enabled, every player, that joins the server will automaticly join the game.  
-If the game ends, the player will be send to the configured Server (You need to set `AutoJoinOnEnd` to false).
+If the game ends, the player will be send to the configured Server (You need to set `AutoJoinOnEnd` to false).  
+StopServerOnEnd will stop the server, if it is set to true.
 
 ----
 ```yaml
